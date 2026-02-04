@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Registration Form</title>
+    <link
+      rel="icon"
+      href="https://www.bing.com/th/id/OIP.u9ETvvsRNPrcDn91f1UikwHaHe?w=193&h=195&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2"
+    />
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+
+    <form>
+      <fieldset>
+        <legend>Personal details</legend>
+
+        <table cellpadding="5">
+          <tr>
+            <td>First Name</td>
+            <td><input type="text" placeholder="Ex:Chalan" /></td>
+          </tr>
+
+          <tr>
+            <td>Surname</td>
+            <td><input type="text" placeholder="Ex:Belliappa" /></td>
+          </tr>
+
+          <tr>
+            <td>Mobile number</td>
+            <td><input type="tel" placeholder="Ex:112-108-5657" /></td>
+          </tr>
+
+          <tr>
+            <td>Email</td>
+            <td><input type="email" placeholder="Ex:Chalan@gmail" /></td>
+          </tr>
+
+          <tr>
+            <td>Password</td>
+            <td><input type="password" placeholder="min 8 characters" /></td>
+          </tr>
+
+          <tr>
+            <td>Confirm Password</td>
+            <td><input type="password" placeholder="min 8 characters" /></td>
+          </tr>
+
+          <tr>
+            <td>DOB</td>
+            <td><input type="date" /></td>
+          </tr>
+
+          <tr>
+            <td>Age</td>
+            <td><input type="number" /></td>
+          </tr>
+
+          <tr>
+            <td>Gender</td>
+            <td>
+              <input type="radio" name="gender" /> Male
+              <input type="radio" name="gender" /> Female
+              <input type="radio" name="gender" /> Others
+            </td>
+          </tr>
+
+          <tr>
+            <td>Select Country</td>
+            <td>
+              <select>
+                <option>INDIA</option>
+                <option>USA</option>
+                <option>UK</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Upload Picture</td>
+            <td><input type="file" /></td>
+          </tr>
+
+          <tr>
+            <td></td>
+            <td><input type="reset" value="Reset" /></td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <br />
+
+      <fieldset>
+        <legend>Course Details</legend>
+
+        <table cellpadding="5">
+          <tr>
+            <td>Select Course</td>
+            <td>
+              <select>
+                <option>Python Full Stack</option>
+                <option>Java Full Stack</option>
+                <option>MERN Stack</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Delivery Mode</td>
+            <td>
+              <input type="radio" name="mode" /> ONLINE
+              <input type="radio" name="mode" /> OFFLINE
+            </td>
+          </tr>
+
+          <tr>
+            <td>Institute Name</td>
+            <td><input type="text" value="TAP ACADEMY" readonly /></td>
+          </tr>
+
+          <tr>
+            <td>Coding Knowledge Level</td>
+            <td><input type="range" /></td>
+          </tr>
+
+          <tr>
+            <td>Comments</td>
+            <td><textarea rows="4" cols="40"></textarea></td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <br />
+
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>
